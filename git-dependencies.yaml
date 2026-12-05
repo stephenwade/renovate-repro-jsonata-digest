@@ -1,6 +1,6 @@
 - uri: https://github.com/OCA/queue.git
-  branch: "18.0"
-  checkout: 035164874c17ef7890f285827c8a56a7ab52d0f2
+  branch: "20.0"
+  checkout: 47b3a670e29df39cf69ff06e1fafda9b36f0719e
 
 - uri: https://github.com/OCA/website.git
   branch: "18.0"
